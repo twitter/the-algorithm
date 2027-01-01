@@ -44,7 +44,7 @@ public class IntArrayDocIdSetIterator extends DocIdSetIterator {
       return docId;
     }
 
-    if (cursor == docIds.length - 1) {
+    if (target == NO_MORE_DOCS || cursor == docIds.length - 1) {
       docId = NO_MORE_DOCS;
       return docId;
     }
